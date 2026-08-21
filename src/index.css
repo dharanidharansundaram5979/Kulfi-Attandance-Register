@@ -1,0 +1,60 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  font-family: 'Nunito', ui-sans-serif, system-ui, sans-serif;
+  color: #3b2314;
+  background-color: #fbf1dd;
+  background-image: radial-gradient(circle at 15% 10%, rgba(227, 164, 56, 0.16), transparent 45%),
+    radial-gradient(circle at 90% 0%, rgba(214, 96, 126, 0.14), transparent 40%),
+    radial-gradient(circle at 50% 100%, rgba(124, 140, 62, 0.1), transparent 45%),
+    repeating-linear-gradient(
+      135deg,
+      rgba(59, 35, 20, 0.025) 0px,
+      rgba(59, 35, 20, 0.025) 2px,
+      transparent 2px,
+      transparent 14px
+    );
+  background-attachment: fixed;
+  min-height: 100vh;
+}
+
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #e3b978;
+  border-radius: 8px;
+}
+
+.font-display {
+  font-family: 'Baloo 2', 'Fredoka', ui-rounded, sans-serif;
+}
+
+/* popsicle-stick style primary button */
+.btn-stick {
+  @apply font-display font-semibold rounded-2xl px-5 py-3 shadow-stick transition-transform active:translate-y-1 active:shadow-none disabled:opacity-40 disabled:pointer-events-none disabled:shadow-none;
+}
+
+.card-panel {
+  @apply bg-white/80 backdrop-blur-sm rounded-3xl shadow-card border border-kulfi-gold/20;
+}
+
+.select-field {
+  @apply bg-kulfi-cream border border-kulfi-gold/40 rounded-xl px-3 py-2 text-sm font-semibold text-kulfi-bark focus:outline-none focus:ring-2 focus:ring-kulfi-gold;
+}
+
+.text-field {
+  @apply bg-kulfi-cream border border-kulfi-gold/40 rounded-xl px-3 py-2 text-sm font-semibold text-kulfi-bark placeholder:text-kulfi-bark/40 focus:outline-none focus:ring-2 focus:ring-kulfi-gold;
+}
